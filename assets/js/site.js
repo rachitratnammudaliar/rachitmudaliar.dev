@@ -10,31 +10,21 @@
     catch (e) { document.body.textContent = "This page can't be shown inside another site."; return; }
   }
 
-  /* Theme: Auto -> Light -> Dark */
+  /* Theme: dark by default, switch to light */
   var themeBtn = document.getElementById("themeToggle");
-  var THEMES = ["auto", "light", "dark"];
-  var LABELS = { auto: "Auto", light: "Light", dark: "Dark" };
-  var NAMES = { auto: "follow system", light: "light", dark: "dark" };
-
-  function currentTheme() { return root.getAttribute("data-theme") || "auto"; }
-
-  function applyTheme(theme) {
-    if (theme === "auto") root.removeAttribute("data-theme");
-    else root.setAttribute("data-theme", theme);
-    try {
-      if (theme === "auto") localStorage.removeItem("theme");
-      else localStorage.setItem("theme", theme);
-    } catch (e) { /* storage blocked: the theme still applies for this visit */ }
-    if (themeBtn) {
-      themeBtn.querySelector(".tool__text").textContent = LABELS[theme];
-      themeBtn.setAttribute("aria-label", "Colour theme: " + NAMES[theme]);
-    }
+  function isLight() { return root.getAttribute("data-theme") === "light"; }
+  function paintToggle() {
+    if (!themeBtn) return;
+    themeBtn.querySelector(".tool__text").textContent = isLight() ? "Dark" : "Light";
+    themeBtn.setAttribute("aria-label", isLight() ? "Switch to dark theme" : "Switch to light theme");
   }
-
   if (themeBtn) {
-    applyTheme(currentTheme());
+    paintToggle();
     themeBtn.addEventListener("click", function () {
-      applyTheme(THEMES[(THEMES.indexOf(currentTheme()) + 1) % THEMES.length]);
+      var next = isLight() ? "dark" : "light";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) { /* storage blocked: still applies this visit */ }
+      paintToggle();
     });
   }
 
@@ -48,9 +38,22 @@
         copyStatus.textContent = "Copied";
         clearTimeout(timer);
         timer = setTimeout(function () { copyStatus.textContent = ""; }, 2500);
-      }, function () { copyStatus.textContent = "Couldn't copy. Select the address instead."; });
+      }, function () { copyStatus.textContent = "Select the address"; });
     });
   } else if (copyBtn) {
     copyBtn.hidden = true;
+  }
+
+  /* Fade sections in as they scroll into view (skipped for reduced motion) */
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduce && items.length) {
+    root.classList.add("js");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
   }
 })();
