@@ -31,10 +31,9 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#02070a">
 
-  <link rel="preload" href="/assets/fonts/inter-display-600.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-display-500.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-var.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
   <script src="/assets/js/theme.js"></script>
@@ -101,49 +100,61 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="top">
-    <div class="wrap top__in">
-      <a class="brand" href="/">Rachit Ratnam Mudaliar</a>
+    <div class="top__in">
+      <a class="brand" href="/" aria-label="Rachit Ratnam Mudaliar, home"><span class="brand__mark" aria-hidden="true">RM</span><span class="brand__name">Rachit Ratnam Mudaliar</span></a>
       <nav class="nav" aria-label="Main">
         <a class="opt" href="#education">Education</a>
         <a class="opt" href="#experience">Experience</a>
         <a class="opt" href="#work">Work</a>
         <a href="#contact">Contact</a>
-        <button class="theme" id="themeToggle" type="button" aria-label="Colour theme: follow system"><span class="tool__text">Auto</span></button>
-        <a class="btn btn--solid" href="https://rachitratnammudaliar.github.io/">More about me</a>
+        <button class="theme" id="themeToggle" type="button" aria-label="Switch to light theme"><span class="tool__text">Light</span></button>
+        <a class="btn" href="https://rachitratnammudaliar.github.io/">More about me</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" aria-labelledby="top-h">
-      <div class="wrap hero__grid">
-        <div>
-          <p class="status">Available for freelance projects, internships and part-time roles</p>
-          <h1 id="top-h">Rachit Ratnam Mudaliar</h1>
-          <p class="hero__role">Freelance Android and iOS app developer</p>
-          <div class="hero__about">
-            <p>I design, build, test and release native apps for Android and iPhone, with a focus on privacy and on apps that work offline. Freelancing since September 2026.</p>
-            <p>Software Systems student at Kauno Kolegija, Kaunas, Lithuania.</p>
+      <div class="wrap">
+        <div class="hero__grid">
+          <div>
+            <p class="pill">Available for freelance projects, internships and part-time roles</p>
+            <h1 id="top-h">Rachit Ratnam <em>Mudaliar</em></h1>
+            <ul class="tags" aria-label="Focus">
+              <li>Freelance app developer</li>
+              <li>Android</li>
+              <li>iOS</li>
+            </ul>
+            <p class="hero__lead">I design, build, test and release native apps for Android and iPhone, with a focus on privacy and on apps that work offline. Freelancing since September 2026.</p>
+            <p class="hero__lead">Software Systems student at Kauno Kolegija, Kaunas, Lithuania.</p>
+            <div class="actions">
+              <a class="btn btn--solid" href="#contact">Hire me</a>
+              <a class="btn btn--ghost" href="https://github.com/rachitratnammudaliar">GitHub</a>
+              <a class="btn btn--ghost" href="https://www.linkedin.com/in/rachitratnammudaliar">LinkedIn</a>
+            </div>
           </div>
-          <div class="actions">
-            <a class="btn btn--solid" href="#contact">Contact me</a>
-            <a class="btn btn--line" href="https://github.com/rachitratnammudaliar">GitHub</a>
-            <a class="btn btn--line" href="https://www.linkedin.com/in/rachitratnammudaliar">LinkedIn</a>
+          <div class="portrait">
+            <img src="/assets/img/rachit-ratnam-mudaliar.webp" width="577" height="577" alt="Portrait of Rachit Ratnam Mudaliar">
+            <span class="portrait__tag">Kaunas, Lithuania</span>
           </div>
-          <p class="proof"><span><strong>3</strong> apps released</span><span><strong>2</strong> platforms</span><span><strong>Public</strong> source on GitHub</span></p>
         </div>
-        <img class="portrait" src="/assets/img/rachit-ratnam-mudaliar.webp" width="577" height="577" alt="Portrait of Rachit Ratnam Mudaliar">
+        <div class="phones" aria-label="Apps I have released">
+          <a href="https://rachitratnammudaliar.github.io/Duedial/" aria-label="Duedial"><img src="/assets/img/apps/duedial-1.webp" width="540" height="1200" alt="Duedial home screen"></a>
+          <a href="https://rachitratnammudaliar.github.io/Kitchtally/" aria-label="Kitchtally"><img src="/assets/img/apps/kitchtally-1.webp" width="540" height="1200" alt="Kitchtally pantry screen"></a>
+          <a href="https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/" aria-label="Target"><img src="/assets/img/apps/target-1.webp" width="540" height="1200" alt="Target today screen"></a>
+        </div>
+        <p class="phones__cap">3 apps released &middot; Android + iPhone &middot; public source on GitHub</p>
       </div>
     </section>
 
-    <section class="block" id="education" aria-labelledby="edu-h">
+    <section class="sec" id="education" aria-labelledby="edu-h">
       <div class="wrap">
-        <p class="label">Education</p>
-        <h2 id="edu-h">Software Systems, in progress</h2>
-        <div class="two">
-          <div class="entry">
+        <p class="eyebrow reveal">Education and skills</p>
+        <h2 class="title reveal" id="edu-h">Software Systems, <em>in progress</em></h2>
+        <div class="bento">
+          <div class="card reveal">
             <h3>Software Systems</h3>
-            <p class="when">Kauno Kolegija, Kaunas, Lithuania &middot; 2026 to present (ongoing)</p>
+            <p class="when">Kauno Kolegija, Kaunas &middot; 2026 to present (ongoing)</p>
             <p>First-year coursework covers the full path from requirements to a working system.</p>
             <ul class="chips" aria-label="Courses">
               <li>Software Systems Engineering</li>
@@ -154,7 +165,7 @@
               <li>Professional English</li>
             </ul>
           </div>
-          <div class="entry" id="skills">
+          <div class="card reveal" id="skills">
             <h3>Skills</h3>
             <dl class="skills">
               <div><dt>Mobile</dt><dd>Android: Kotlin, Jetpack Compose, Room, Health Connect. iOS: Swift, SwiftUI</dd></div>
@@ -169,46 +180,59 @@
       </div>
     </section>
 
-    <section class="block" id="experience" aria-labelledby="exp-h">
+    <section class="sec" id="experience" aria-labelledby="exp-h">
       <div class="wrap">
-        <p class="label">Experience</p>
-        <h2 id="exp-h">Building and releasing apps</h2>
-        <div class="timeline">
-          <article class="role">
-            <p class="role__when">Sept 2026 to present</p>
-            <div>
-              <h3>Freelance Android and iOS App Developer</h3>
-              <p class="role__org">Independent &middot; Kaunas, Lithuania, working remotely</p>
-              <ul class="points">
-                <li>Design, build and release native apps for Android (Kotlin, Jetpack Compose) and iPhone (Swift, SwiftUI).</li>
-                <li>Released three apps, Duedial, Kitchtally and Target, each with public source, versioned releases and automated builds through GitHub Actions.</li>
-                <li>Design for privacy and offline use: data stays on the device, with no account, ads or tracking.</li>
-              </ul>
-            </div>
+        <p class="eyebrow reveal">Experience</p>
+        <h2 class="title reveal" id="exp-h">Building and <em>releasing</em> apps</h2>
+        <div class="tl">
+          <article class="card reveal">
+            <p class="when">Sept 2026 to present</p>
+            <h3>Freelance Android and iOS App Developer</h3>
+            <p>Independent &middot; Kaunas, Lithuania, working remotely</p>
+            <ul class="points">
+              <li>Design, build and release native apps for Android (Kotlin, Jetpack Compose) and iPhone (Swift, SwiftUI).</li>
+              <li>Released three apps, Duedial, Kitchtally and Target, each with public source, versioned releases and automated builds through GitHub Actions.</li>
+              <li>Design for privacy and offline use: data stays on the device, with no account, ads or tracking.</li>
+            </ul>
           </article>
-          <article class="role">
-            <p class="role__when">2026 to present</p>
-            <div>
-              <h3>Cohort Hub <span class="pill">In development</span></h3>
-              <p class="role__org">University project, Software Systems Engineering</p>
-              <ul class="points">
-                <li>Specified a web app for a study group's timetable, deadlines and course updates: 44 functional requirements, data flow diagrams and UML activity diagrams.</li>
-                <li>Next: build it with Node.js, Express and PostgreSQL, with role-based access, an audit log and secure sessions.</li>
-              </ul>
-            </div>
+          <article class="card reveal">
+            <p class="when">2026 to present</p>
+            <h3>Cohort Hub <span class="badge">In development</span></h3>
+            <p>University project, Software Systems Engineering</p>
+            <ul class="points">
+              <li>Specified a web app for a study group&rsquo;s timetable, deadlines and course updates: 44 functional requirements, data flow diagrams and UML activity diagrams.</li>
+              <li>Next: build it with Node.js, Express and PostgreSQL, with role-based access, an audit log and secure sessions.</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="block" id="work" aria-labelledby="work-h">
+    <section class="sec" id="services" aria-labelledby="svc-h">
       <div class="wrap">
-        <p class="label">Proof of work</p>
-        <h2 id="work-h">Apps you can install and read the code for</h2>
-        <p class="lead">Each app is built natively for both platforms and released on GitHub. Tap an app to open its page.</p>
+        <p class="eyebrow reveal">Work with me</p>
+        <h2 class="title reveal" id="svc-h">What I can <em>build</em> for you</h2>
+        <div class="services">
+          <div class="card reveal"><p class="service__n">01</p><h3>Native Android apps</h3><p>Kotlin and Jetpack Compose, from first screen to signed release build.</p></div>
+          <div class="card reveal"><p class="service__n">02</p><h3>Native iPhone apps</h3><p>Swift and SwiftUI, built to feel at home on iOS.</p></div>
+          <div class="card reveal"><p class="service__n">03</p><h3>Offline-first and private</h3><p>Data stays on the device. No account, no ads, no tracking.</p></div>
+        </div>
+        <ol class="steps reveal" aria-label="How a project runs">
+          <li><strong>Brief</strong>We talk through what you need.</li>
+          <li><strong>Prototype</strong>You see and try the key screens early.</li>
+          <li><strong>Build</strong>Regular builds and updates as it takes shape.</li>
+          <li><strong>Release</strong>Signed builds, with the source handed over.</li>
+        </ol>
+      </div>
+    </section>
 
+    <section class="sec" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <p class="eyebrow reveal">Proof of work</p>
+        <h2 class="title reveal" id="work-h">Apps you can <em>install</em> and read the code for</h2>
+        <p class="lead reveal">Each app is built natively for both platforms and released on GitHub. Download it, open its page, or read the source.</p>
         <div class="work">
-          <article class="case" aria-labelledby="duedial-h">
+          <article class="card card--glow case reveal" aria-labelledby="duedial-h">
             <div>
               <h3 id="duedial-h">Duedial</h3>
               <p class="case__tag">Subscription and bill tracker with reminders</p>
@@ -217,25 +241,16 @@
                 <dt>Stack</dt><dd>Kotlin, Jetpack Compose, Room; Swift, SwiftUI</dd>
                 <dt>Release</dt><dd>v1.3.1</dd>
               </dl>
-              <ul class="points">
-                <li>Plan types for subscriptions, free trials, free tiers and lifetime purchases, with a monthly total that spreads longer plans across months.</li>
-                <li>Reminders are scheduled on the device, so they fire even when the app is closed.</li>
-                <li>Backups move between Android and iPhone: export on one, import on the other.</li>
-              </ul>
+              <ul class="points"><li>Plan types for subscriptions, free trials, free tiers and lifetime purchases, with a monthly total that spreads longer plans across months.</li><li>Reminders are scheduled on the device, so they fire even when the app is closed.</li><li>Backups move between Android and iPhone: export on one, import on the other.</li></ul>
               <p class="links">
-                <a href="https://rachitratnammudaliar.github.io/Duedial/">App page</a>
-                <a href="https://github.com/rachitratnammudaliar/Duedial">Source</a>
-                <a href="https://github.com/rachitratnammudaliar/Duedial/releases/latest">Releases</a>
+                <a class="btn btn--solid" href="https://github.com/rachitratnammudaliar/Duedial/releases/latest">Download latest</a>
+                <a class="btn btn--ghost" href="https://rachitratnammudaliar.github.io/Duedial/">App page</a>
+                <a class="btn btn--ghost" href="https://github.com/rachitratnammudaliar/Duedial">Source</a>
               </p>
             </div>
-            <a class="shots" href="https://rachitratnammudaliar.github.io/Duedial/" aria-label="Open the Duedial app page">
-              <img src="/assets/img/apps/duedial-1.webp" width="540" height="1200" loading="lazy" alt="Duedial home screen">
-              <img src="/assets/img/apps/duedial-2.webp" width="540" height="1200" loading="lazy" alt="Duedial subscription detail screen">
-              <img src="/assets/img/apps/duedial-3.webp" width="540" height="1200" loading="lazy" alt="Duedial settings screen">
-            </a>
+            <div class="shots"><img src="/assets/img/apps/duedial-1.webp" width="540" height="1200" loading="lazy" alt="Duedial home screen"><img src="/assets/img/apps/duedial-2.webp" width="540" height="1200" loading="lazy" alt="Duedial subscription detail screen"><img src="/assets/img/apps/duedial-3.webp" width="540" height="1200" loading="lazy" alt="Duedial settings screen"></div>
           </article>
-
-          <article class="case" aria-labelledby="kitchtally-h">
+          <article class="card card--glow case reveal" aria-labelledby="kitchtally-h">
             <div>
               <h3 id="kitchtally-h">Kitchtally</h3>
               <p class="case__tag">Grocery and pantry tracker with a shopping list</p>
@@ -244,25 +259,16 @@
                 <dt>Stack</dt><dd>Kotlin, Jetpack Compose, Room; Swift, SwiftUI</dd>
                 <dt>Release</dt><dd>v1.3.0</dd>
               </dl>
-              <ul class="points">
-                <li>Counts stock the way people think about it: pieces, percent left, grams, or meals remaining.</li>
-                <li>Shopping list grouped by shop, with a price check against what other shops charged last time.</li>
-                <li>"Cook a meal" takes one meal off each ingredient in one tap. Android also has a home-screen widget.</li>
-              </ul>
+              <ul class="points"><li>Counts stock the way people think about it: pieces, percent left, grams, or meals remaining.</li><li>Shopping list grouped by shop, with a price check against what other shops charged last time.</li><li>&ldquo;Cook a meal&rdquo; takes one meal off each ingredient in one tap. Android also has a home-screen widget.</li></ul>
               <p class="links">
-                <a href="https://rachitratnammudaliar.github.io/Kitchtally/">App page</a>
-                <a href="https://github.com/rachitratnammudaliar/Kitchtally">Source</a>
-                <a href="https://github.com/rachitratnammudaliar/Kitchtally/releases/latest">Releases</a>
+                <a class="btn btn--solid" href="https://github.com/rachitratnammudaliar/Kitchtally/releases/latest">Download latest</a>
+                <a class="btn btn--ghost" href="https://rachitratnammudaliar.github.io/Kitchtally/">App page</a>
+                <a class="btn btn--ghost" href="https://github.com/rachitratnammudaliar/Kitchtally">Source</a>
               </p>
             </div>
-            <a class="shots" href="https://rachitratnammudaliar.github.io/Kitchtally/" aria-label="Open the Kitchtally app page">
-              <img src="/assets/img/apps/kitchtally-1.webp" width="540" height="1200" loading="lazy" alt="Kitchtally pantry screen">
-              <img src="/assets/img/apps/kitchtally-2.webp" width="540" height="1200" loading="lazy" alt="Kitchtally shopping list screen">
-              <img src="/assets/img/apps/kitchtally-3.webp" width="540" height="1200" loading="lazy" alt="Kitchtally cook a meal screen">
-            </a>
+            <div class="shots"><img src="/assets/img/apps/kitchtally-1.webp" width="540" height="1200" loading="lazy" alt="Kitchtally pantry screen"><img src="/assets/img/apps/kitchtally-2.webp" width="540" height="1200" loading="lazy" alt="Kitchtally shopping list screen"><img src="/assets/img/apps/kitchtally-3.webp" width="540" height="1200" loading="lazy" alt="Kitchtally cook a meal screen"></div>
           </article>
-
-          <article class="case" aria-labelledby="target-h">
+          <article class="card card--glow case reveal" aria-labelledby="target-h">
             <div>
               <h3 id="target-h">Target</h3>
               <p class="case__tag">Habit and goal tracker with streaks and charts</p>
@@ -271,58 +277,57 @@
                 <dt>Stack</dt><dd>Kotlin, Jetpack Compose, Room, Health Connect; Swift, SwiftUI</dd>
                 <dt>Release</dt><dd>v1.0.1</dd>
               </dl>
-              <ul class="points">
-                <li>Targets, not to-dos: done or not, by a time of day, or an amount such as kilometres or steps.</li>
-                <li>On Android, steps, distance and active time from Samsung Health tick targets automatically through Health Connect.</li>
-                <li>Streaks that rest days and skips don't break, hit rates over 7, 30 and 90 days, and a heatmap for each target.</li>
-              </ul>
+              <ul class="points"><li>Targets, not to-dos: done or not, by a time of day, or an amount such as kilometres or steps.</li><li>On Android, steps, distance and active time from Samsung Health tick targets automatically through Health Connect.</li><li>Streaks that rest days and skips don&rsquo;t break, hit rates over 7, 30 and 90 days, and a heatmap for each target.</li></ul>
               <p class="links">
-                <a href="https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/">App page</a>
-                <a href="https://github.com/rachitratnammudaliar/Target-Habit-Goal-Tracker">Source</a>
-                <a href="https://github.com/rachitratnammudaliar/Target-Habit-Goal-Tracker/releases/latest">Releases</a>
+                <a class="btn btn--solid" href="https://github.com/rachitratnammudaliar/Target-Habit-Goal-Tracker/releases/latest">Download latest</a>
+                <a class="btn btn--ghost" href="https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/">App page</a>
+                <a class="btn btn--ghost" href="https://github.com/rachitratnammudaliar/Target-Habit-Goal-Tracker">Source</a>
               </p>
             </div>
-            <a class="shots" href="https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/" aria-label="Open the Target app page">
-              <img src="/assets/img/apps/target-1.webp" width="540" height="1200" loading="lazy" alt="Target today screen">
-              <img src="/assets/img/apps/target-2.webp" width="540" height="1200" loading="lazy" alt="Target progress screen">
-              <img src="/assets/img/apps/target-3.webp" width="540" height="1200" loading="lazy" alt="Target running goal screen">
-            </a>
+            <div class="shots"><img src="/assets/img/apps/target-1.webp" width="540" height="1200" loading="lazy" alt="Target today screen"><img src="/assets/img/apps/target-2.webp" width="540" height="1200" loading="lazy" alt="Target progress screen"><img src="/assets/img/apps/target-3.webp" width="540" height="1200" loading="lazy" alt="Target running goal screen"></div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="block" id="github" aria-labelledby="gh-h">
+    <section class="sec" id="github" aria-labelledby="gh-h">
       <div class="wrap">
-        <p class="label">GitHub</p>
-        <h2 id="gh-h">Everything is public</h2>
-        <div class="band">
+        <p class="eyebrow reveal">GitHub</p>
+        <h2 class="title reveal" id="gh-h">Everything is <em>public</em></h2>
+        <div class="card card--glow band reveal">
           <p>Source code, versioned releases and the automated build setup for all three apps are on my GitHub profile.</p>
           <a class="btn btn--solid" href="https://github.com/rachitratnammudaliar">github.com/rachitratnammudaliar</a>
         </div>
       </div>
     </section>
 
-    <section class="block" id="contact" aria-labelledby="contact-h">
+    <section class="contact" id="contact" aria-labelledby="contact-h">
       <div class="wrap">
-        <p class="label">Contact</p>
-        <h2 id="contact-h">Let's talk about your app</h2>
-        <p class="lead">Email is the fastest way to reach me. I'm in Kaunas (UTC+2 in winter, UTC+3 in summer) and work remotely. Tell me what you want to build, and any dates that matter.</p>
-        <a class="mail" href="mailto:rachit.work@protonmail.com">rachit.work@protonmail.com</a>
-        <button class="btn btn--line" id="copyEmail" type="button" data-email="rachit.work@protonmail.com">Copy</button><span id="copyStatus" role="status"></span>
-        <p class="contact__links">
-          <a href="https://www.linkedin.com/in/rachitratnammudaliar">LinkedIn</a>
-          <a href="https://github.com/rachitratnammudaliar">GitHub</a>
-          <a href="/rachit-ratnam-mudaliar.vcf" download>Save contact</a>
-        </p>
+        <p class="eyebrow">Contact</p>
+        <h2 class="title" id="contact-h">Let&rsquo;s talk about <em>your app</em></h2>
+        <p class="lead">Email is the fastest way to reach me. I&rsquo;m in Kaunas (UTC+2 in winter, UTC+3 in summer) and work remotely. Tell me what you want to build and any dates that matter.</p>
+        <div class="mailrow">
+          <a class="mail" href="mailto:rachit.work@protonmail.com">rachit.work@protonmail.com</a>
+          <button class="btn btn--solid" id="copyEmail" type="button" data-email="rachit.work@protonmail.com">Copy</button>
+          <span id="copyStatus" role="status"></span>
+        </div>
+        <div class="actions">
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/rachitratnammudaliar">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/rachitratnammudaliar">GitHub</a>
+          <a class="btn btn--ghost" href="/rachit-ratnam-mudaliar.vcf" download>Save contact</a>
+        </div>
       </div>
     </section>
 
-    <section class="more" aria-labelledby="more-h">
+    <section class="sec" aria-labelledby="more-h">
       <div class="wrap">
-        <h2 id="more-h">Want the full story?</h2>
-        <p>Where I'm from, how I got into software, and what I'm working towards.</p>
-        <a class="btn btn--solid" href="https://rachitratnammudaliar.github.io/">More about me</a>
+        <div class="card card--glow story reveal">
+          <div>
+            <h2 id="more-h">Want the full story?</h2>
+            <p>Where I&rsquo;m from, how I got into software, and what I&rsquo;m working towards.</p>
+          </div>
+          <a class="btn btn--solid" href="https://rachitratnammudaliar.github.io/">More about me</a>
+        </div>
       </div>
     </section>
   </main>
