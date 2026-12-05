@@ -230,6 +230,7 @@
               <li>Specified a web app for a study group&rsquo;s timetable, deadlines and course updates: 44 functional requirements, data flow diagrams and UML activity diagrams.</li>
               <li>Built and released it with Node.js, SQLite and Caddy on Oracle Cloud, demonstrated it in class, and it is now used by my class group PSe-6.</li>
               <li>Built with security in mind: sign-in lockout, an audit log, nightly backups and automated tests that attack the server.</li>
+            <li>Extended it with Cohort Hub apps written in Java: a desktop app for Mac and Windows and an Android app, built and released automatically with GitHub Actions, with public source.</li>
             </ul>
           </article>
         </div>
@@ -301,13 +302,15 @@
               <h3 id="cohorthub-h">Cohort Hub</h3>
               <p class="case__tag">Study management web app for a class: timetable, rooms, deadlines and announcements</p>
               <dl class="facts">
-                <dt>Platforms</dt><dd>Web, on any phone or computer, in English and Lithuanian</dd>
-                <dt>Stack</dt><dd>Node.js, SQLite, Caddy, Oracle Cloud (Frankfurt)</dd>
+                <dt>Platforms</dt><dd>Web, on any phone or computer, in English and Lithuanian. Apps for Mac, Windows and Android</dd>
+                <dt>Stack</dt><dd>Node.js, SQLite, Caddy, Oracle Cloud (Frankfurt). Apps in Java (Swing and Android)</dd>
                 <dt>Status</dt><dd>Live, used by my class group PSe-6</dd>
               </dl>
-              <ul class="points"><li>One page answers what a student needs each morning: the next lesson, its room in large type, what is later today, and what is due soon.</li><li>The class representative changes a room, cancels a lesson or posts a deadline or announcement, and everyone sees it straight away. Students only read.</li><li>Accounts are approved by an admin. Lecturers sign in to manage only their own courses, and students can mark deadlines as done.</li><li>Built with security in mind: sign-in lockout, an audit log, nightly backups, automated tests that attack the server, and a public privacy notice. Moodle and calendar import is planned next.</li></ul>
+              <ul class="points"><li>One page answers what a student needs each morning: the next lesson, its room in large type, what is later today, and what is due soon.</li><li>The class representative changes a room, cancels a lesson or posts a deadline or announcement, and everyone sees it straight away. Students only read.</li><li>Accounts are approved by an admin. Lecturers sign in to manage only their own courses, and students can mark deadlines as done.</li><li>Built with security in mind: sign-in lockout, an audit log, nightly backups, automated tests that attack the server, and a public privacy notice. Moodle and calendar import is planned next.</li><li>Cohort Hub Desktop and Cohort Hub for Android are free, open source Java apps for the same timetable and deadlines, with a Mac installer, a Windows installer and an Android APK built by GitHub Actions on every release.</li></ul>
               <p class="links">
                 <a class="btn btn--solid" href="https://cohorthub.rachitmudaliar.dev/">Open Cohort Hub</a>
+                <a class="btn btn--ghost" href="https://cohorthub.rachitmudaliar.dev/download">Get the apps</a>
+                <a class="btn btn--ghost" href="https://github.com/rachitratnammudaliar/cohort-hub-app">App source</a>
                 <a class="btn btn--ghost" href="https://cohorthub.rachitmudaliar.dev/privacy">Privacy notice</a>
               </p>
             </div>
