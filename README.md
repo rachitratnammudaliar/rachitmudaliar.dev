@@ -2,7 +2,7 @@
 
 **Live:** [rachitmudaliar.dev](https://rachitmudaliar.dev)
 
-The portfolio of Rachit Ratnam Mudaliar, a Software Systems student at Kauno Kolegija in Kaunas, Lithuania. It shows three native Android and iOS apps (Duedial, Kitchtally, Target), the Cohort Hub university project, and how to get in touch.
+The portfolio of Rachit Ratnam Mudaliar, a Software Systems student at Kauno Kolegija in Kaunas, Lithuania. It shows three native Android and iOS apps (Duedial, Kitchtally, Target), the Cohort Hub university project, the Keynova marketplace demo, and how to get in touch.
 
 ## How it's built
 
