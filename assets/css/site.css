@@ -296,3 +296,6 @@ em { font-style: italic; }
   .li__text { flex-basis: 100%; padding-top: 0; }
   .li__cta { width: 100%; margin-top: .5rem; }
 }
+
+.feature-collage { grid-column: 1 / -1; margin: 0; padding: 0; overflow: hidden; }
+.feature-collage a, .feature-collage img { display: block; width: 100%; height: auto; }
